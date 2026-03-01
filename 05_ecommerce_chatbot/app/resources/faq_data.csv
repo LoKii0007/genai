@@ -1,0 +1,9 @@
+id,question,answer,category,status,created_at
+1,What is your return policy?,You can return any product within 30 days of purchase.,Orders,Published,2026-03-01
+2,How long does shipping take?,Shipping usually takes 3-5 business days.,Shipping,Published,2026-03-01
+3,Do you offer international shipping?,Yes we ship to selected countries outside India.,Shipping,Published,2026-03-01
+4,How can I reset my password?,Click on 'Forgot Password' on the login page and follow the instructions.,Account,Published,2026-03-01
+5,What payment methods are accepted?,We accept credit cards debit cards UPI and net banking.,Payments,Published,2026-03-01
+6,Can I cancel my order?,Orders can be cancelled before they are shipped.,Orders,Draft,2026-03-01
+7,Do you provide refunds?,Refunds are processed within 5-7 business days after approval.,Payments,Published,2026-03-01
+8,How do I contact support?,You can contact support via email or live chat on our website.,Support,Published,2026-03-01
