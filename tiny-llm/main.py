@@ -1,5 +1,5 @@
 def main():
-    print("Hello from 05-ecommerce-chatbot!")
+    print("Hello from tiny-llm!")
 
 
 if __name__ == "__main__":

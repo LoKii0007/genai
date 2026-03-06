@@ -4,6 +4,9 @@ import chromadb
 from chromadb.utils import embedding_functions
 from groq import Groq
 import os
+from dotenv import load_dotenv
+
+load_dotenv(Path(__file__).parent / ".env")
 
 chroma_client = chromadb.Client()
 
@@ -75,6 +78,8 @@ def get_answer(query):
         ],
         model=GROQ_MODLE_NAME,
     )
+    
+    print(answer.choices[0].message.content)
 
     return answer.choices[0].message.content
 
@@ -86,7 +91,3 @@ if __name__ == "__main__":
 
     ingest_faq_data(faq_path)
 
-    query = "can i get my money back"
-
-    answer = get_answer(query)
-    print(answer)
